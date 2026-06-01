@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Azs.Client/Azs.Client.csproj" Id="2fb61a28-9b98-419f-9834-b9ff66243ddd" />
+  <Project Path="Azs.Server/Azs.Server.csproj" />
+  <Project Path="Azs.Shared/Azs.Shared.csproj" />
+  <Project Path="Azs.Tests/Azs.Tests.csproj" Id="c1335b16-18c2-485d-b157-514470bab4ad" />
+</Solution>
